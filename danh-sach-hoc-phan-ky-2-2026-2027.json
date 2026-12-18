@@ -2,7 +2,7 @@
   "app": "VKU-Credit-Registration-Helper",
   "schemaVersion": 2,
   "scope": "shared_courses",
-  "exportedAt": "2026-12-18T16:46:35.850Z",
+  "exportedAt": "2026-12-18T17:05:07.101Z",
   "data": {
     "portalOrigin": "https://dk1.vku.udn.vn",
     "lastScanAt": 1797612301066,
@@ -2309,8 +2309,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -2331,8 +2331,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -2353,8 +2353,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -2375,8 +2375,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -2397,8 +2397,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -2419,8 +2419,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -2441,8 +2441,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -2463,8 +2463,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -2485,8 +2485,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -2507,8 +2507,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           }
         ],
@@ -2583,8 +2583,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -2605,8 +2605,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -2681,8 +2681,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": ""
           },
           {
@@ -2703,8 +2703,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -2747,8 +2747,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -2769,8 +2769,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -2791,8 +2791,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": ""
           },
           {
@@ -2813,8 +2813,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -2879,8 +2879,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -2901,8 +2901,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": ""
           },
           {
@@ -2989,8 +2989,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "13"
           },
           {
@@ -3011,8 +3011,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "14"
           }
         ],
@@ -3065,8 +3065,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -3087,8 +3087,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -3109,8 +3109,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -3153,8 +3153,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -3185,8 +3185,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -3229,8 +3229,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -3251,8 +3251,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -3273,8 +3273,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -3295,8 +3295,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -3317,8 +3317,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -3339,8 +3339,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -3361,8 +3361,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -3383,8 +3383,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -3405,8 +3405,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -3427,8 +3427,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           },
           {
@@ -3449,8 +3449,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "13"
           },
           {
@@ -3515,8 +3515,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "16"
           },
           {
@@ -3537,8 +3537,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "17"
           },
           {
@@ -3559,8 +3559,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "18"
           },
           {
@@ -3581,8 +3581,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "19"
           },
           {
@@ -3647,8 +3647,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "22"
           },
           {
@@ -3669,8 +3669,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "23"
           },
           {
@@ -3735,8 +3735,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "26"
           },
           {
@@ -3757,8 +3757,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "27"
           },
           {
@@ -3939,8 +3939,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -3961,8 +3961,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -4015,8 +4015,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -4081,8 +4081,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -4103,8 +4103,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -4125,8 +4125,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -4147,8 +4147,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -4169,8 +4169,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -4191,8 +4191,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -4235,8 +4235,8 @@
                 "weeksRaw": "24,25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           }
         ],
@@ -4311,8 +4311,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -4333,8 +4333,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -4355,8 +4355,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -4421,8 +4421,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           }
         ],
@@ -4475,8 +4475,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -4497,8 +4497,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -4541,8 +4541,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -4563,8 +4563,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -4585,8 +4585,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           }
         ],
@@ -4617,8 +4617,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -4639,8 +4639,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -4661,8 +4661,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -4683,8 +4683,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -4705,8 +4705,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -4727,8 +4727,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -4781,8 +4781,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -4835,8 +4835,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -4857,8 +4857,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -4879,8 +4879,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -4901,8 +4901,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -4945,8 +4945,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -4989,8 +4989,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -5119,8 +5119,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -5173,8 +5173,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -5195,8 +5195,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -5217,8 +5217,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -5305,8 +5305,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -5327,8 +5327,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           }
         ],
@@ -5545,8 +5545,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -5567,8 +5567,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -5589,8 +5589,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -5611,8 +5611,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -5677,8 +5677,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -5699,8 +5699,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -5721,8 +5721,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -5743,8 +5743,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -5765,8 +5765,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -5787,8 +5787,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           },
           {
@@ -5809,8 +5809,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "13"
           },
           {
@@ -5875,8 +5875,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "16"
           },
           {
@@ -5897,8 +5897,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "17"
           },
           {
@@ -5919,8 +5919,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "18"
           },
           {
@@ -5941,8 +5941,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "19"
           },
           {
@@ -5963,8 +5963,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "20"
           },
           {
@@ -5985,8 +5985,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "21"
           },
           {
@@ -6051,8 +6051,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "24"
           }
         ],
@@ -6193,8 +6193,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -6237,8 +6237,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -6259,8 +6259,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -6325,8 +6325,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           }
         ],
@@ -6357,8 +6357,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -6379,8 +6379,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -6401,8 +6401,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -6423,8 +6423,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -6445,8 +6445,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -6533,8 +6533,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -6555,8 +6555,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -6609,8 +6609,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -6631,8 +6631,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -6697,8 +6697,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -6785,8 +6785,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -6807,8 +6807,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -6829,8 +6829,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -6895,8 +6895,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "14"
           },
           {
@@ -6939,8 +6939,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "16"
           },
           {
@@ -6961,8 +6961,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "17"
           }
         ],
@@ -7069,8 +7069,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -7091,8 +7091,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -7157,8 +7157,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -7211,8 +7211,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -7255,8 +7255,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -7277,8 +7277,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -7321,8 +7321,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           }
         ],
@@ -7397,8 +7397,8 @@
                 "weeksRaw": "24,25,29->35,37,39->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -7419,8 +7419,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -7463,8 +7463,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -7527,8 +7527,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -7581,8 +7581,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -7635,8 +7635,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -7679,8 +7679,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -7701,8 +7701,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -7767,8 +7767,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -7811,8 +7811,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           }
         ],
@@ -7843,8 +7843,8 @@
                 "weeksRaw": "22->25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -7865,8 +7865,8 @@
                 "weeksRaw": "22->25,29->35,37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -7909,8 +7909,8 @@
                 "weeksRaw": "22->25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -7931,8 +7931,8 @@
                 "weeksRaw": "22->25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -7975,8 +7975,8 @@
                 "weeksRaw": "22->25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -7997,8 +7997,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -8073,8 +8073,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -8117,8 +8117,8 @@
                 "weeksRaw": "22->25,29->35,37,39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -8149,8 +8149,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -8269,8 +8269,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -8301,8 +8301,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -8367,8 +8367,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -8389,8 +8389,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -8411,8 +8411,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -8443,8 +8443,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -8465,8 +8465,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -8497,8 +8497,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -8519,8 +8519,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -8563,8 +8563,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -8673,8 +8673,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -8717,8 +8717,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -8739,8 +8739,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           }
         ],
@@ -8771,8 +8771,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -8793,8 +8793,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -8837,8 +8837,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -8859,8 +8859,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -8881,8 +8881,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -8903,8 +8903,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -8925,8 +8925,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -8969,8 +8969,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -8991,8 +8991,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -9057,8 +9057,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "14"
           },
           {
@@ -9079,8 +9079,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "15"
           },
           {
@@ -9155,8 +9155,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -9209,8 +9209,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -9253,8 +9253,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -9297,8 +9297,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -9319,8 +9319,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -9523,8 +9523,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -9621,8 +9621,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -9643,8 +9643,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -9665,8 +9665,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -9687,8 +9687,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -9709,8 +9709,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -9731,8 +9731,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -9753,8 +9753,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -9775,8 +9775,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           }
         ],
@@ -9937,8 +9937,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -9959,8 +9959,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -10003,8 +10003,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -10025,8 +10025,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -10079,8 +10079,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -10101,8 +10101,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -10145,8 +10145,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -10167,8 +10167,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -10189,8 +10189,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -10255,8 +10255,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -10277,8 +10277,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -10299,8 +10299,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -10321,8 +10321,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           }
         ],
@@ -10353,8 +10353,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -10397,8 +10397,8 @@
                 "weeksRaw": "24,25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           }
         ],
@@ -10451,8 +10451,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -10473,8 +10473,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -10495,8 +10495,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -10517,8 +10517,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           }
         ],
@@ -10571,8 +10571,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -10593,8 +10593,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -10637,8 +10637,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -10681,8 +10681,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           }
         ],
@@ -10713,8 +10713,8 @@
                 "weeksRaw": "24->25,29->35,37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -10865,8 +10865,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -10887,8 +10887,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -10909,8 +10909,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -10953,8 +10953,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -10975,8 +10975,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -10997,8 +10997,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           }
         ],
@@ -11095,8 +11095,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -11181,8 +11181,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -11203,8 +11203,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -11225,8 +11225,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -11247,8 +11247,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -11443,8 +11443,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -11487,8 +11487,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -11509,8 +11509,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -11531,8 +11531,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -11553,8 +11553,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -11617,8 +11617,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -11649,8 +11649,8 @@
                 "weeksRaw": "22->25,29->34"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -11703,8 +11703,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -11757,8 +11757,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -11779,8 +11779,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -11801,8 +11801,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -11855,8 +11855,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -11887,8 +11887,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -11941,8 +11941,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -11973,8 +11973,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -12005,8 +12005,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -12027,8 +12027,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -12059,8 +12059,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->5)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -12091,8 +12091,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -12123,8 +12123,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -12167,8 +12167,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           }
         ],
@@ -12243,8 +12243,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           }
         ],
@@ -12297,8 +12297,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -12405,8 +12405,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -12523,8 +12523,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -12545,8 +12545,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -12611,8 +12611,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -12633,8 +12633,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -12655,8 +12655,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -12677,8 +12677,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -12721,8 +12721,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -12743,8 +12743,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -12787,8 +12787,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "13"
           },
           {
@@ -12809,8 +12809,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "14"
           },
           {
@@ -12831,8 +12831,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "15"
           }
         ],
@@ -12929,8 +12929,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -12951,8 +12951,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -12995,8 +12995,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -13061,8 +13061,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -13083,8 +13083,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           }
         ],
@@ -13223,8 +13223,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -13245,8 +13245,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -13277,8 +13277,8 @@
                 "weeksRaw": "24,25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -13449,8 +13449,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -13503,8 +13503,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -13601,8 +13601,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -13753,8 +13753,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -13807,8 +13807,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -13937,8 +13937,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -13969,8 +13969,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14001,8 +14001,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14033,8 +14033,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14065,8 +14065,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->10)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14151,8 +14151,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -14227,8 +14227,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           }
         ],
@@ -14451,8 +14451,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14483,8 +14483,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14515,8 +14515,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14547,8 +14547,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14579,8 +14579,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14675,8 +14675,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14707,8 +14707,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -14729,8 +14729,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -14751,8 +14751,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -14795,8 +14795,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           }
         ],
@@ -14827,8 +14827,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -14903,8 +14903,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           }
         ],
@@ -14989,8 +14989,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -15011,8 +15011,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -15033,8 +15033,8 @@
                 "weeksRaw": "24,25,29->35,37,39->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -15065,8 +15065,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -15221,8 +15221,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -15243,8 +15243,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -15287,8 +15287,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           }
         ],
@@ -15319,8 +15319,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -15359,8 +15359,8 @@
                 "weeksRaw": "22->25,29->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -15459,8 +15459,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -15481,8 +15481,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -15503,8 +15503,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -15525,8 +15525,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -15569,8 +15569,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           }
         ],
@@ -15687,8 +15687,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -15709,8 +15709,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -15775,8 +15775,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -15797,8 +15797,8 @@
                 "weeksRaw": "22->25,28->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "7"
           },
           {
@@ -15841,8 +15841,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           }
         ],
@@ -15873,8 +15873,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -15967,8 +15967,8 @@
                 "weeksRaw": "22->25,29->35,37,39,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -16125,8 +16125,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16285,8 +16285,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16317,8 +16317,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16381,8 +16381,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->10)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16445,8 +16445,8 @@
                 "weeksRaw": "29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16477,8 +16477,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16509,8 +16509,8 @@
                 "weeksRaw": "22->25,29->35,37,39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16541,8 +16541,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 3->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16573,8 +16573,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16605,8 +16605,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16637,8 +16637,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -16659,8 +16659,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -16691,8 +16691,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16723,8 +16723,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16755,8 +16755,8 @@
                 "weeksRaw": "22->25,29->38,40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -16905,8 +16905,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -16991,8 +16991,8 @@
                 "weeksRaw": "24,25,29->38,40,41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17089,8 +17089,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->2)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           }
         ],
@@ -17121,8 +17121,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17143,8 +17143,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17175,8 +17175,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17207,8 +17207,8 @@
                 "weeksRaw": "24,25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->10)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17229,8 +17229,8 @@
                 "weeksRaw": "24,25,29->36"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 8->10)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17261,8 +17261,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17315,8 +17315,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17337,8 +17337,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 8->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17369,8 +17369,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17391,8 +17391,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17423,8 +17423,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17455,8 +17455,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17509,8 +17509,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -17531,8 +17531,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->7)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17585,8 +17585,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -17617,8 +17617,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17649,8 +17649,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17681,8 +17681,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17713,8 +17713,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17745,8 +17745,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17809,8 +17809,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 8->10)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17841,8 +17841,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17873,8 +17873,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17905,8 +17905,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17937,8 +17937,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -17969,8 +17969,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18013,8 +18013,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -18035,8 +18035,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "4"
           },
           {
@@ -18057,8 +18057,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -18079,8 +18079,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -18123,8 +18123,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "8"
           },
           {
@@ -18177,8 +18177,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18241,8 +18241,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18273,8 +18273,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18327,8 +18327,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18349,8 +18349,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -18381,8 +18381,8 @@
                 "weeksRaw": "24,25,28->35,37,39->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18403,8 +18403,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -18457,8 +18457,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -18489,8 +18489,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18575,8 +18575,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18629,8 +18629,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -18737,8 +18737,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -18801,8 +18801,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18833,8 +18833,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18897,8 +18897,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -18929,8 +18929,8 @@
                 "weeksRaw": "22->25,29->37"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -18983,8 +18983,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19015,8 +19015,8 @@
                 "weeksRaw": "24,25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->3)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19047,8 +19047,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19111,8 +19111,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19143,8 +19143,8 @@
                 "weeksRaw": "24,25,29->35,37,39->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19175,8 +19175,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19207,8 +19207,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19239,8 +19239,8 @@
                 "weeksRaw": "22->25,29->39"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19303,8 +19303,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19443,8 +19443,8 @@
                 "weeksRaw": "24,25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19475,8 +19475,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -19497,8 +19497,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           },
           {
@@ -19519,8 +19519,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "3"
           },
           {
@@ -19563,8 +19563,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "5"
           },
           {
@@ -19585,8 +19585,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "6"
           },
           {
@@ -19651,8 +19651,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "9"
           },
           {
@@ -19673,8 +19673,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "10"
           },
           {
@@ -19695,8 +19695,8 @@
                 "weeksRaw": "24,25,29->38,40->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "11"
           },
           {
@@ -19717,8 +19717,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "12"
           },
           {
@@ -19739,8 +19739,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "13"
           },
           {
@@ -19761,8 +19761,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "14"
           },
           {
@@ -19783,8 +19783,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "15"
           },
           {
@@ -19805,8 +19805,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "16"
           },
           {
@@ -19827,8 +19827,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Ba 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "17"
           },
           {
@@ -19871,8 +19871,8 @@
                 "weeksRaw": "24,25,28->35,37,39->42"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Sáu 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "19"
           }
         ],
@@ -19925,8 +19925,8 @@
                 "weeksRaw": "24,25,29->41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 6->8)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -19957,8 +19957,8 @@
                 "weeksRaw": "24,25,29->38,40,41"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Hai 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],
@@ -19989,8 +19989,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           },
           {
@@ -20011,8 +20011,8 @@
                 "weeksRaw": "24,25,29->40"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Năm 1->4)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "2"
           }
         ],
@@ -20043,8 +20043,8 @@
                 "weeksRaw": "22->25,29->38"
               }
             ],
-            "status": "conflict",
-            "statusText": "Lớp HP trùng TKB (T.Tư 6->9)",
+            "status": "needs_refresh",
+            "statusText": "Cần tải lại từ TK của bạn để lấy link ĐK",
             "stt": "1"
           }
         ],

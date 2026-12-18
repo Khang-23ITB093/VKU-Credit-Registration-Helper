@@ -400,6 +400,10 @@
 
   function exportJsonBackup() {
     const payload = VkuStorage.exportBackupPayload(ui.state);
+    const needsRefreshCount = Object.values((payload.data && payload.data.courseDetails) || {})
+      .reduce((sum, det) => sum + (Array.isArray(det && det.classes)
+        ? det.classes.filter((c) => c && c.status === 'needs_refresh').length
+        : 0), 0);
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -409,7 +413,11 @@
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showStatus('Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).');
+    showStatus(
+      needsRefreshCount > 0
+        ? `Đã xuất JSON dùng chung (đã xóa nhãn trùng TKB cá nhân; ${needsRefreshCount} lớp thiếu link sẽ hiện nút "Tải link ĐK").`
+        : 'Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).'
+    );
   }
 
   function bindEvents() {

@@ -180,4 +180,173 @@ describe('VkuStorage & Backup', () => {
     assert.equal(state.catalog['105'].isRegistered, true);
     assert.equal(Object.keys(state.plannedClasses).length, 0);
   });
+
+  it('strips personal conflict status on export and distinguishes needs_refresh vs full', () => {
+    let state = Storage.createDefaultState();
+    state.portalOrigin = 'https://dk1.vku.udn.vn';
+    state = Storage.upsertCatalog(state, [
+      { id: '18', code: 'IT1001', name: 'Lập trình hướng đối tượng', credits: 3 }
+    ], 'https://dk1.vku.udn.vn', 1000);
+    state = Storage.upsertCourseDetail(state, '18', {
+      courseId: '18',
+      code: 'IT1001',
+      name: 'Lập trình hướng đối tượng',
+      credits: 3,
+      portalOrigin: 'https://dk1.vku.udn.vn',
+      fetchedAt: 1000,
+      classes: [
+        {
+          classKey: '18::1::OOP (1)',
+          className: 'OOP (1)',
+          enrolled: 20,
+          maxSlots: 40,
+          status: 'open',
+          statusText: 'Chọn',
+          registerHref: 'https://dk1.vku.udn.vn/sv/dang-ky-tung-lophp?hocphan_id=18&idlop=22754&m=40'
+        },
+        {
+          classKey: '18::2::OOP (2)',
+          className: 'OOP (2)',
+          enrolled: 25,
+          maxSlots: 40,
+          status: 'conflict',
+          statusText: 'Lớp HP trùng TKB (T.Tư 1->2)',
+          registerHref: ''
+        },
+        {
+          classKey: '18::3::OOP (3)',
+          className: 'OOP (3)',
+          enrolled: 40,
+          maxSlots: 40,
+          status: 'conflict',
+          statusText: 'Lớp HP trùng TKB (T.Năm 1->2)',
+          registerHref: ''
+        }
+      ]
+    });
+
+    const payload = Storage.exportBackupPayload(state);
+    const exportedClasses = payload.data.courseDetails['18'].classes;
+    assert.equal(exportedClasses.length, 3);
+    assert.equal(exportedClasses[0].status, 'open');
+    assert.match(exportedClasses[0].registerHref, /idlop=22754/);
+
+    assert.equal(exportedClasses[1].status, 'needs_refresh');
+    assert.equal(exportedClasses[1].registerHref, '');
+    assert.ok(!/trùng\s*tkb/i.test(exportedClasses[1].statusText));
+
+    assert.equal(exportedClasses[2].status, 'full');
+    assert.equal(exportedClasses[2].statusText, 'Hết chỗ');
+    assert.equal(exportedClasses[2].registerHref, '');
+  });
+
+  it('strips legacy conflict status on import and merges registerHref links across JSONs', () => {
+    const legacyPayload = {
+      app: 'VKU-Credit-Registration-Helper',
+      schemaVersion: 2,
+      scope: 'shared_courses',
+      data: {
+        portalOrigin: 'https://dk1.vku.udn.vn',
+        lastScanAt: 1000,
+        catalog: {
+          '18': { id: '18', code: 'IT1001', name: 'OOP', credits: 3, isRegistered: false }
+        },
+        courseDetails: {
+          '18': {
+            courseId: '18',
+            code: 'IT1001',
+            name: 'OOP',
+            credits: 3,
+            fetchedAt: 1000,
+            classes: [
+              {
+                classKey: '18::1::OOP (1)',
+                className: 'OOP (1)',
+                enrolled: 30,
+                maxSlots: 40,
+                status: 'open',
+                statusText: 'Chọn',
+                registerHref: 'https://dk1.vku.udn.vn/sv/dang-ky-tung-lophp?hocphan_id=18&idlop=22754&m=40'
+              },
+              {
+                classKey: '18::2::OOP (2)',
+                className: 'OOP (2)',
+                enrolled: 28,
+                maxSlots: 40,
+                status: 'conflict',
+                statusText: 'Lớp HP trùng TKB (T.Tư 1->2)',
+                registerHref: ''
+              }
+            ]
+          }
+        }
+      }
+    };
+
+    const importedReplace = Storage.validateAndMergeBackup(Storage.createDefaultState(), legacyPayload, 'replace');
+    assert.equal(importedReplace.courseDetails['18'].classes[1].status, 'needs_refresh');
+    assert.ok(!/trùng\s*tkb/i.test(importedReplace.courseDetails['18'].classes[1].statusText));
+
+    const secondAccountPayload = {
+      app: 'VKU-Credit-Registration-Helper',
+      schemaVersion: 2,
+      scope: 'shared_courses',
+      data: {
+        portalOrigin: 'https://dk1.vku.udn.vn',
+        lastScanAt: 2000,
+        catalog: {
+          '18': { id: '18', code: 'IT1001', name: 'OOP', credits: 3, isRegistered: false }
+        },
+        courseDetails: {
+          '18': {
+            courseId: '18',
+            code: 'IT1001',
+            name: 'OOP',
+            credits: 3,
+            fetchedAt: 2000,
+            classes: [
+              {
+                classKey: '18::1::OOP (1)',
+                className: 'OOP (1)',
+                enrolled: 32,
+                maxSlots: 40,
+                status: 'conflict',
+                statusText: 'Lớp HP trùng TKB (T.Hai 1->2)',
+                registerHref: ''
+              },
+              {
+                classKey: '18::2::OOP (2)',
+                className: 'OOP (2)',
+                enrolled: 29,
+                maxSlots: 40,
+                status: 'open',
+                statusText: 'Chọn',
+                registerHref: 'https://dk1.vku.udn.vn/sv/dang-ky-tung-lophp?hocphan_id=18&idlop=22755&m=40'
+              }
+            ]
+          }
+        }
+      }
+    };
+
+    const merged = Storage.validateAndMergeBackup(importedReplace, secondAccountPayload, 'merge');
+    const mergedClasses = merged.courseDetails['18'].classes;
+    assert.equal(mergedClasses[0].status, 'open');
+    assert.equal(mergedClasses[0].enrolled, 32);
+    assert.match(mergedClasses[0].registerHref, /idlop=22754/);
+    assert.equal(mergedClasses[1].status, 'open');
+    assert.equal(mergedClasses[1].enrolled, 29);
+    assert.match(mergedClasses[1].registerHref, /idlop=22755/);
+
+    // Also test merging when existing state has newer fetchedAt than incoming backup
+    const reverseMerged = Storage.validateAndMergeBackup(
+      Storage.validateAndMergeBackup(Storage.createDefaultState(), secondAccountPayload, 'replace'),
+      legacyPayload,
+      'merge'
+    );
+    assert.equal(reverseMerged.courseDetails['18'].classes[0].status, 'open');
+    assert.match(reverseMerged.courseDetails['18'].classes[0].registerHref, /idlop=22754/);
+    assert.equal(reverseMerged.courseDetails['18'].classes[1].status, 'open');
+    assert.match(reverseMerged.courseDetails['18'].classes[1].registerHref, /idlop=22755/);
+  });
 });

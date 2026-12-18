@@ -346,6 +346,13 @@
     return (cls && cls.lecturer ? String(cls.lecturer).trim() : '') || 'Chưa phân công';
   }
 
+  function isClassAvailable(cls) {
+    if (!cls) return false;
+    const isFull = cls.status === 'full' || (cls.maxSlots > 0 && cls.enrolled >= cls.maxSlots);
+    if (isFull) return false;
+    return Boolean(cls.registerHref || cls.status === 'open' || cls.status === 'needs_refresh');
+  }
+
   function renderClassesTab() {
     const totalCachedClasses = Object.values(ui.state.courseDetails || {}).reduce(
       (sum, d) => sum + (Array.isArray(d.classes) ? d.classes.length : 0),
@@ -380,7 +387,8 @@
     const pool = getSchedulePool();
 
     el.courseList.innerHTML = groups.map((group) => {
-      const openCount = group.classes.filter((c) => c.status === 'open').length;
+      const openCount = group.classes.filter(isClassAvailable).length;
+      const missingLinkCount = group.classes.filter((c) => c && c.status === 'needs_refresh').length;
       const errMsg = ui.failedErrors[group.id];
       const isOpen = openStateMap.has(group.id) ? openStateMap.get(group.id) : ui.allAccordionsOpen;
       const openAttr = isOpen ? 'open' : '';
@@ -405,7 +413,7 @@
       }
 
       const baseClasses = group.classes.filter((cls) => {
-        if (ui.onlyOpen && cls.status !== 'open') return false;
+        if (ui.onlyOpen && !isClassAvailable(cls)) return false;
         const conflicts = VkuScheduleParser.findScheduleConflicts({ ...cls, source: 'candidate' }, pool);
         if (ui.hideConflict && conflicts.length > 0) return false;
         return true;
@@ -445,6 +453,9 @@
       const badgeHtml = openCount > 0
         ? `<span class="badge badge-green">${openCount}/${group.classes.length} còn chỗ</span>`
         : `<span class="badge badge-red">0/${group.classes.length} còn chỗ</span>`;
+      const missingBadgeHtml = missingLinkCount > 0
+        ? `<span class="badge badge-orange">Thiếu ${missingLinkCount} link ĐK</span>`
+        : '';
 
       const cardsHtml = visibleClasses.length === 0
         ? '<div class="meta-text" style="grid-column:1/-1;">Không có lớp nào khớp bộ lọc hiện tại.</div>'
@@ -476,10 +487,15 @@
               ? `<div class="status-conflict">${VkuParser.escapeHtml(conflicts.map((c) => c.reason).join(' | '))}</div>`
               : '';
 
-            const actionHtml = cls.registerHref
-              ? `<button type="button" class="register-btn open-register-btn" data-course-id="${VkuParser.escapeHtml(group.id)}" data-class-key="${VkuParser.escapeHtml(cls.classKey)}">Đăng ký</button>
-                 <button type="button" class="btn-outline btn-sm copy-register-btn" data-href="${VkuParser.escapeHtml(cls.registerHref)}">Copy link</button>`
-              : `<span class="status-full">${VkuParser.escapeHtml(cls.statusText || 'Hết chỗ')}</span>`;
+            let actionHtml;
+            if (cls.registerHref) {
+              actionHtml = `<button type="button" class="register-btn open-register-btn" data-course-id="${VkuParser.escapeHtml(group.id)}" data-class-key="${VkuParser.escapeHtml(cls.classKey)}">Đăng ký</button>
+                 <button type="button" class="btn-outline btn-sm copy-register-btn" data-href="${VkuParser.escapeHtml(cls.registerHref)}">Copy link</button>`;
+            } else if (cls.status === 'needs_refresh') {
+              actionHtml = `<button type="button" class="btn-blue btn-sm fetch-one-btn" data-course-id="${VkuParser.escapeHtml(group.id)}" title="${VkuParser.escapeHtml(cls.statusText || 'Tải lại môn này từ tài khoản của bạn để lấy link ĐK')}">Tải link ĐK</button>`;
+            } else {
+              actionHtml = `<span class="status-full">${VkuParser.escapeHtml(cls.statusText || 'Hết chỗ')}</span>`;
+            }
 
             return `
               <div class="${cardClasses}">
@@ -508,6 +524,7 @@
             <span class="course-title">${VkuParser.escapeHtml(group.code ? `${group.code} - ${group.name}` : group.name)} (${group.credits} TC)</span>
             <span class="badge badge-gray tabular-nums">ID:${VkuParser.escapeHtml(group.id)}</span>
             ${badgeHtml}
+            ${missingBadgeHtml}
             <div class="accordion-tools">
               <button type="button" class="btn-outline btn-sm copy-cancel-id-btn" data-course-id="${VkuParser.escapeHtml(group.id)}">Copy Hủy</button>
               <button type="button" class="btn-blue btn-sm fetch-one-btn" data-course-id="${VkuParser.escapeHtml(group.id)}">Tải lại</button>
@@ -772,7 +789,8 @@
       .filter((cat) => {
         if (force) return true;
         const det = ui.state.courseDetails[cat.id];
-        return !(det && Array.isArray(det.classes) && det.classes.length > 0);
+        if (!det || !Array.isArray(det.classes) || det.classes.length === 0) return true;
+        return det.classes.some((c) => c && c.status === 'needs_refresh');
       });
 
     if (candidates.length === 0) {
@@ -855,6 +873,10 @@
 
   function exportJsonBackup() {
     const payload = VkuStorage.exportBackupPayload(ui.state);
+    const needsRefreshCount = Object.values((payload.data && payload.data.courseDetails) || {})
+      .reduce((sum, det) => sum + (Array.isArray(det && det.classes)
+        ? det.classes.filter((c) => c && c.status === 'needs_refresh').length
+        : 0), 0);
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -864,7 +886,11 @@
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast('Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).');
+    showToast(
+      needsRefreshCount > 0
+        ? `Đã xuất JSON dùng chung (đã xóa nhãn trùng TKB cá nhân; ${needsRefreshCount} lớp thiếu link sẽ hiện nút "Tải link ĐK").`
+        : 'Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).'
+    );
   }
 
   function bindEvents() {
