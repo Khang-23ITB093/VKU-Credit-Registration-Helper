@@ -37,6 +37,8 @@ Repo đã đính kèm sẵn file dữ liệu lớp học phần dùng chung **[d
    - Chọn **Ghi đè toàn bộ (Replace)** nếu bạn muốn thay toàn bộ danh mục và chi tiết lớp bằng file mới.
 
 > **Lưu ý:** File JSON chia sẻ dùng chung chỉ chứa danh mục môn, danh sách lớp, link đăng ký và link hủy nhanh — **không chứa lịch cá nhân**, nên lịch đã đăng ký và các lớp dự kiến của bạn vẫn được giữ nguyên.
+>
+> **Khuyến nghị để dữ liệu đúng nhất với cá nhân:** File JSON dùng chung chỉ mang tính tham khảo nhanh (sĩ số cũ hoặc một số lớp chưa có sẵn link ĐK do tài khoản người xuất bị trùng lịch). Sau khi nhập JSON và đăng nhập vào `dk1`/`dk2`, bạn nên bấm **Quét lại trang VKU**, rồi chọn **Tải lớp đã chọn** (hoặc bấm **Tải link ĐK** ở từng lớp thiếu link, hoặc bật **Tải mới** → **Tải toàn bộ**) để lấy sĩ số và link đăng ký chính xác nhất cho tài khoản của bạn.
 
 ---
 
