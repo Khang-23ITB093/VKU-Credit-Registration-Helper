@@ -305,7 +305,7 @@
     const catalog = ui.state.catalog || {};
     const rawIds = ui.selectedIds.size > 0
       ? Array.from(ui.selectedIds)
-      : Object.keys(details);
+      : [...Object.keys(details), ...Object.keys(catalog)];
     const ids = Array.from(new Set(rawIds.map(String)));
 
     const groups = [];
@@ -324,7 +324,7 @@
           classes: Array.isArray(det.classes) ? det.classes : [],
           uncached: false
         });
-      } else if (cat && ui.selectedIds.has(id)) {
+      } else if (cat) {
         groups.push({
           id,
           code: cat.code,
