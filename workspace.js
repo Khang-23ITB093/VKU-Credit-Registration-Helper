@@ -175,6 +175,8 @@
     if (tabs.length === 0) return null;
     const regTab = tabs.find((t) => /dang-ky-tin-chi/i.test(t.url || ''));
     if (regTab) return regTab;
+    const lichHocTab = tabs.find((t) => /lich-hoc/i.test(t.url || ''));
+    if (lichHocTab) return lichHocTab;
     if (ui.state.portalOrigin) {
       const sameOrigin = tabs.find((t) => (t.url || '').startsWith(ui.state.portalOrigin));
       if (sameOrigin) return sameOrigin;
@@ -744,7 +746,10 @@
       if (!res || !res.ok) throw new Error((res && res.error) || 'Quét trang thất bại.');
       ui.state = await VkuStorage.loadState();
       renderAll();
-      showToast(`Đã quét ${res.data.catalog.length} học phần từ ${res.data.portalOrigin.replace('https://', '')}`);
+      const srcNote = (res.data.scheduleSource === 'lich-hoc' || res.data.scheduleSource === 'lich-hoc-fallback')
+        ? ' (đã đồng bộ lịch từ /sv/lich-hoc)'
+        : '';
+      showToast(`Đã quét ${res.data.catalog.length} học phần từ ${res.data.portalOrigin.replace('https://', '')}${srcNote}`);
     } catch (err) {
       showToast(err.message || 'Lỗi quét trang VKU.', true);
     } finally {
@@ -854,12 +859,12 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `vku-credit-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `vku-shared-courses-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast('Đã xuất file backup JSON.');
+    showToast('Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).');
   }
 
   function bindEvents() {

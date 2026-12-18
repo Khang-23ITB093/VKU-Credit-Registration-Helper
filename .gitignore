@@ -1,0 +1,12 @@
+# Saved local VKU web pages & browser asset folders
+học phần đã đăng ký/
+trang lịch/
+*_files/
+*.download
+Hệ thống đăng ký tín chỉ*.html
+Hệ thống quản lý đào tạo*.html
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini

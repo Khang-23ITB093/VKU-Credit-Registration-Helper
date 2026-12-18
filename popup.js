@@ -104,6 +104,9 @@
     const regTab = allVku.find((t) => /dang-ky-tin-chi/i.test(t.url || ''));
     if (regTab) return regTab;
 
+    const lichHocTab = allVku.find((t) => /lich-hoc/i.test(t.url || ''));
+    if (lichHocTab) return lichHocTab;
+
     const [active] = await chrome.tabs.query({ active: true, currentWindow: true });
     if (active && isLoggedInVkuUrl(active.url)) {
       return active;
@@ -401,12 +404,12 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `vku-credit-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `vku-shared-courses-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showStatus('Đã xuất file backup JSON.');
+    showStatus('Đã xuất JSON dùng chung (chỉ gồm lớp học phần, link ĐK & hủy — không gồm lịch cá nhân).');
   }
 
   function bindEvents() {

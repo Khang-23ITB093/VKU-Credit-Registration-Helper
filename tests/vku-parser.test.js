@@ -1,17 +1,118 @@
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const path = require('node:path');
 const VkuParser = require('../lib/vku-parser.js');
+const VkuScheduleParser = require('../lib/schedule-parser.js');
 
-const FIXTURE_PATH = path.join(
-  __dirname,
-  '..',
-  'Hệ thống quản lý đào tạo - Trường Đại học CNTT&TT Việt - Hàn.html'
-);
+const PORTAL_FIXTURE_HTML = `
+  <div class="alert alert-info">
+    Tối thiểu: 14 TC, Tối đa: 25 TC | Đã đăng ký: 3 TC
+  </div>
+  <table class="hientai">
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Mã học phần</th>
+        <th>Tên học phần</th>
+        <th>Số TC</th>
+        <th>Thời gian ĐK</th>
+        <th>Giảng viên</th>
+        <th>Thời khóa biểu</th>
+        <th>Tuần học</th>
+        <th>Hủy</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>SS1001</td>
+        <td>Triết học Mác - Lênin (4)</td>
+        <td>3</td>
+        <td>2026-01-01</td>
+        <td>ThS Trần Văn Thái</td>
+        <td>T.Ba 6->9</td>
+        <td>48->53</td>
+        <td><a href="/sv/xoa-dang-ky-tung-lophp?id=81">Hủy</a></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>SS1001</td>
+        <td>Triết học Mác - Lênin (4)</td>
+        <td></td>
+        <td>2026-01-01</td>
+        <td>ThS Trần Văn Thái</td>
+        <td>T.Năm 6->9</td>
+        <td>47->52</td>
+        <td><a href="/sv/xoa-dang-ky-tung-lophp?id=81">Hủy</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <table class="table">
+    <tbody>
+      <!-- <button class="xem" data-id="9999"></button> -->
+      <tr class="success">
+        <td>1</td>
+        <td>SS1001</td>
+        <td>Triết học Mác - Lênin</td>
+        <td>3</td>
+        <td><button class="xem" data-id="81">Xem</button></td>
+        <td>X</td>
+      </tr>
+      <tr class="success">
+        <td>2</td>
+        <td>NS1013</td>
+        <td>Xác suất thống kê</td>
+        <td>2</td>
+        <td><button class="xem" data-id="55">Xem</button></td>
+        <td>X</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>BA1002</td>
+        <td>Kinh tế chính trị Mác - Lênin</td>
+        <td>2</td>
+        <td><button class="xem" data-id="105">Xem</button></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <table class="dkbs">
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Xác suất thống kê (1)</td>
+        <td>70</td>
+        <td>70</td>
+        <td>TS Nguyễn Văn A</td>
+        <td>T.Ba 1->3</td>
+        <td>48->52</td>
+        <td>Đã đầy</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>Xác suất thống kê (1)</td>
+        <td>70</td>
+        <td>70</td>
+        <td>TS Nguyễn Văn A</td>
+        <td>T.Năm 1->3</td>
+        <td>48->52</td>
+        <td>Đã đầy</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Xác suất thống kê (2)</td>
+        <td>70</td>
+        <td>40</td>
+        <td>ThS Lê Thị B</td>
+        <td>T.Sáu 1->3</td>
+        <td>48->52</td>
+        <td><a href="/sv/dang-ky?id=55&lop=2">Đăng ký</a></td>
+      </tr>
+    </tbody>
+  </table>
+`;
 
-describe('VkuParser with real VKU HTML fixture', () => {
-  const html = fs.readFileSync(FIXTURE_PATH, 'utf8');
+describe('VkuParser with portal HTML fixtures', () => {
+  const html = PORTAL_FIXTURE_HTML;
   const origin = 'https://daotao.vku.udn.vn';
 
   it('extracts credit limits accurately', () => {
@@ -38,9 +139,9 @@ describe('VkuParser with real VKU HTML fixture', () => {
     ]);
   });
 
-  it('extracts all B2 catalog courses and data-id vault without reading HTML comments', () => {
+  it('extracts catalog courses and data-id vault without reading HTML comments', () => {
     const catalog = VkuParser.parseCatalogFromDocument(html, origin);
-    assert.equal(catalog.length, 34);
+    assert.equal(catalog.length, 3);
     const triet = catalog.find((c) => c.id === '81');
     assert.ok(triet);
     assert.equal(triet.code, 'SS1001');
@@ -214,5 +315,87 @@ describe('VkuParser with real VKU HTML fixture', () => {
     assert.equal(VkuParser.matchesSearchQuery('NS1013 - Xác suất thống kê', 'xstk'), true);
     assert.equal(VkuParser.matchesSearchQuery('81 SS1001 Triết học Mác - Lênin', '81'), true);
     assert.equal(VkuParser.matchesSearchQuery('NS1013 - Xác suất thống kê', 'lịch sử'), false);
+  });
+
+  it('parses /sv/lich-hoc schedule table including rowspan and unscheduled rows', () => {
+    const lichHocHtml = `
+      <table class="table table-striped jambo_table bulk_action">
+        <thead>
+          <tr class="headings">
+            <th>#</th>
+            <th>Tên lớp học phần</th>
+            <th>Giảng viên</th>
+            <th>Tuần</th>
+            <th>Phòng</th>
+            <th>Thứ</th>
+            <th>Tiết</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Chuyên đề 3 (IT) (5)_AI Coding</td>
+            <td>. Matsuda Tomoya</td>
+            <td><b>22->25,29->39</b></td>
+            <td><b>K.A207</b></td>
+            <td><b>Tư</b></td>
+            <td><b>1->2</b></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Thực tập thực tế (IT) (1)</td>
+            <td>Khoa. KH MT</td>
+            <td><b>22->25,29->45</b></td>
+            <td><b>(Chọn)</b></td>
+            <td><b>_</b></td>
+            <td><b>_</b></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td rowspan="3">Tiếng Nhật nâng cao 1 (1)</td>
+            <td>ThS. Nguyễn Thị Mai Phương</td>
+            <td><b>22->25,29->39</b></td>
+            <td><b>K.A201</b></td>
+            <td><b>Ba</b></td>
+            <td><b>6->8</b></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td style="display: none;">Tiếng Nhật nâng cao 1 (1)</td>
+            <td>ThS. Nguyễn Thị Mai Phương</td>
+            <td><b>22->25,29->39</b></td>
+            <td><b>K.A201</b></td>
+            <td><b>Năm</b></td>
+            <td><b>1->3</b></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td style="display: none;">Tiếng Nhật nâng cao 1 (1)</td>
+            <td>ThS. Nguyễn Thị Mai Phương</td>
+            <td><b>22->25,29->35,37,39,40</b></td>
+            <td><b>K.A201</b></td>
+            <td><b>Sáu</b></td>
+            <td><b>6->8</b></td>
+          </tr>
+        </tbody>
+      </table>
+    `;
+
+    assert.ok(VkuParser.findLichHocTable(lichHocHtml));
+    const parsed = VkuParser.parseLichHocFromDocument(lichHocHtml, 'https://dk1.vku.udn.vn');
+    assert.equal(parsed.length, 3);
+    assert.equal(parsed[0].portalOrigin, 'https://dk1.vku.udn.vn');
+    assert.equal(parsed[0].fromLichHoc, true);
+    assert.deepEqual(parsed[0].sessions, [
+      { scheduleRaw: 'T.Tư 1->2', weeksRaw: '22->25,29->39', room: 'K.A207' }
+    ]);
+    assert.deepEqual(parsed[1].sessions, [
+      { scheduleRaw: '', weeksRaw: '22->25,29->45' }
+    ]);
+    assert.equal(parsed[2].sessions.length, 3);
+    assert.deepEqual(
+      parsed[2].sessions.map((s) => VkuScheduleParser.parseScheduleString(s.scheduleRaw)[0].day),
+      [3, 5, 6]
+    );
   });
 });

@@ -71,14 +71,60 @@
     }
   }
 
+  async function fetchLichHocFallback(origin, timeoutMs = 10000) {
+    if (!origin) return null;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(`${origin}/sv/lich-hoc`, {
+        method: 'GET',
+        credentials: 'same-origin',
+        cache: 'no-store',
+        signal: controller.signal
+      });
+      if (!response.ok || /\/(login|dang-nhap)\b/i.test(response.url || '')) {
+        return null;
+      }
+      const html = await response.text();
+      if (!VkuParser.findLichHocTable(html)) {
+        return null;
+      }
+      return VkuParser.parseLichHocFromDocument(html, origin);
+    } catch (_) {
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   async function scanLivePortalPage(options = {}) {
     const isAuto = Boolean(options && options.auto);
     const origin = window.location.origin;
     const hasCatalogDom = document.querySelectorAll('button.xem[data-id]').length > 0;
     const hasRegisteredTable = Boolean(document.querySelector('table.hientai'));
+    const hasLichHocTable = Boolean(VkuParser.findLichHocTable(document));
 
     const catalog = hasCatalogDom ? VkuParser.parseCatalogFromDocument(document, origin) : [];
-    const registeredCourses = hasRegisteredTable ? VkuParser.parseRegisteredFromDocument(document, origin) : [];
+    let registeredCourses = [];
+    let scheduleSource = '';
+
+    if (hasRegisteredTable) {
+      registeredCourses = VkuParser.parseRegisteredFromDocument(document, origin);
+      scheduleSource = 'dang-ky-tin-chi';
+    } else if (hasLichHocTable) {
+      registeredCourses = VkuParser.parseLichHocFromDocument(document, origin);
+      scheduleSource = 'lich-hoc';
+    }
+
+    if ((!hasRegisteredTable || registeredCourses.length === 0) && !hasLichHocTable && !isAuto && options.fallbackLichHoc !== false) {
+      const fallbackList = await fetchLichHocFallback(origin, 10000);
+      if (Array.isArray(fallbackList) && fallbackList.length > 0) {
+        registeredCourses = fallbackList;
+        scheduleSource = 'lich-hoc-fallback';
+      }
+    }
+
+    const hasRegisteredSource = hasRegisteredTable || hasLichHocTable || scheduleSource === 'lich-hoc-fallback';
     const creditLimits = VkuParser.parseCreditLimitsFromDocument(document);
     const hasCreditText = creditLimits.minCredits > 0 || creditLimits.maxCredits > 0 || creditLimits.registeredCredits > 0;
     const scannedAt = Date.now();
@@ -95,7 +141,7 @@
       } else if (origin && !next.portalOrigin) {
         next.portalOrigin = origin;
       }
-      if (hasRegisteredTable) {
+      if (hasRegisteredSource) {
         next = VkuStorage.syncRegisteredCourses(
           next,
           registeredCourses,
@@ -113,11 +159,12 @@
       portalOrigin: (useSaved && savedState && savedState.portalOrigin) || origin,
       scannedAt: (useSaved && savedState && savedState.lastScanAt) || scannedAt,
       hasCatalogDom,
-      hasRegisteredTable,
+      hasRegisteredTable: hasRegisteredSource,
+      scheduleSource,
       catalog: (!skippedStale && hasCatalogDom)
         ? catalog
         : Object.values((savedState && savedState.catalog) || {}),
-      registeredCourses: (!skippedStale && hasRegisteredTable)
+      registeredCourses: (!skippedStale && hasRegisteredSource)
         ? registeredCourses
         : ((savedState && savedState.registeredCourses) || []),
       creditLimits: (!skippedStale && hasCreditText)
@@ -477,13 +524,15 @@
 
   function initAutoScan() {
     const regTable = document.querySelector('table.hientai');
+    const lichHocTable = VkuParser.findLichHocTable(document);
     const hasCatalog = Boolean(document.querySelector('button.xem[data-id]'));
-    if (!regTable && !hasCatalog) return;
+    if (!regTable && !lichHocTable && !hasCatalog) return;
 
     lastDomUpdateAt = Date.now();
     scanLivePortalPage({ auto: false }).catch(() => {});
 
-    if (regTable && typeof MutationObserver !== 'undefined') {
+    const observeTarget = regTable || lichHocTable;
+    if (observeTarget && typeof MutationObserver !== 'undefined') {
       let debounceTimer = null;
       const observer = new MutationObserver(() => {
         lastDomUpdateAt = Date.now();
@@ -492,7 +541,7 @@
           scanLivePortalPage({ auto: false }).catch(() => {});
         }, 400);
       });
-      observer.observe(regTable, { childList: true, subtree: true });
+      observer.observe(observeTarget, { childList: true, subtree: true });
     }
   }
 

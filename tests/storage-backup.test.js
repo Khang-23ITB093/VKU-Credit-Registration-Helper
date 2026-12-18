@@ -85,9 +85,25 @@ describe('VkuStorage & Backup', () => {
     assert.equal(state.catalog['55'].isRegistered, false);
   });
 
-  it('records registration history and exports/imports backup safely', () => {
+  it('exports shared-only JSON without personal data and preserves user state on import', () => {
     let state = Storage.createDefaultState();
     state.portalOrigin = 'https://dk1.vku.udn.vn';
+    state = Storage.upsertCatalog(state, [
+      { id: '300', code: 'BA1001', name: 'Khởi sự kinh doanh', credits: 2, isRegistered: true }
+    ], 'https://dk1.vku.udn.vn', 1000);
+    state = Storage.upsertCourseDetail(state, '300', {
+      courseId: '300',
+      code: 'BA1001',
+      name: 'Khởi sự kinh doanh',
+      portalOrigin: 'https://dk1.vku.udn.vn',
+      classes: [{ classKey: '300::2::Khởi sự kinh doanh (2)', className: 'Khởi sự kinh doanh (2)', registerHref: 'https://dk1.vku.udn.vn/sv/dang-ky?id=300&lop=2', sessions: [] }]
+    });
+    state = Storage.syncRegisteredCourses(
+      state,
+      [{ courseId: '300', code: 'BA1001', name: 'Khởi sự kinh doanh (2)', credits: 2 }],
+      { minCredits: 14, maxCredits: 25, registeredCredits: 2 },
+      1500
+    );
     state = Storage.recordHistoryEntry(state, {
       courseId: '300',
       code: 'BA1001',
@@ -99,13 +115,69 @@ describe('VkuStorage & Backup', () => {
 
     const payload = Storage.exportBackupPayload(state);
     assert.equal(payload.app, 'VKU-Credit-Registration-Helper');
-    assert.equal(payload.data.registrationHistory.length, 1);
+    assert.equal(payload.scope, 'shared_courses');
+    assert.equal(payload.data.catalog['300'].isRegistered, false);
+    assert.ok(payload.data.courseDetails['300']);
+    assert.equal(payload.data.registeredCourses, undefined);
+    assert.equal(payload.data.plannedClasses, undefined);
+    assert.equal(payload.data.registrationHistory, undefined);
+    assert.equal(payload.data.creditLimits, undefined);
 
-    const freshState = Storage.createDefaultState();
-    const merged = Storage.validateAndMergeBackup(freshState, payload, 'merge');
-    assert.equal(merged.portalOrigin, 'https://dk1.vku.udn.vn');
-    assert.equal(merged.registrationHistory[0].registerHref, 'https://dk1.vku.udn.vn/sv/dang-ky?id=300&lop=2');
+    // Other user importing shared JSON keeps their own personal schedule & history
+    let otherUser = Storage.createDefaultState();
+    otherUser = Storage.syncRegisteredCourses(
+      otherUser,
+      [{ courseId: '81', code: 'SS1001', name: 'Triết học', credits: 3 }],
+      { minCredits: 14, maxCredits: 25, registeredCredits: 3 },
+      2000
+    );
+    const merged = Storage.validateAndMergeBackup(otherUser, payload, 'merge');
+    assert.equal(merged.registeredCourses.length, 1);
+    assert.equal(merged.registeredCourses[0].courseId, '81');
+    assert.ok(merged.courseDetails['300']);
+    assert.equal(merged.catalog['300'].isRegistered, false);
 
-    assert.throws(() => Storage.validateAndMergeBackup(freshState, { bad: true }, 'merge'));
+    const replaced = Storage.validateAndMergeBackup(otherUser, payload, 'replace');
+    assert.equal(replaced.registeredCourses.length, 1);
+    assert.equal(replaced.registeredCourses[0].courseId, '81');
+    assert.equal(replaced.creditLimits.registeredCredits, 3);
+    assert.ok(replaced.courseDetails['300']);
+
+    assert.throws(() => Storage.validateAndMergeBackup(otherUser, { bad: true }, 'merge'));
+  });
+
+  it('enriches /sv/lich-hoc items from catalog and auto-unpins matching planned classes', () => {
+    let state = Storage.createDefaultState();
+    state = Storage.upsertCatalog(state, [
+      { id: '105', code: 'BA1002', name: 'Kinh tế chính trị Mác - Lênin', credits: 2, isRegistered: false }
+    ], 'https://dk1.vku.udn.vn', 1000);
+    state = Storage.togglePlannedClass(state, {
+      classKey: '105::11::Kinh tế chính trị Mác - Lênin (11)',
+      courseId: '105',
+      code: 'BA1002',
+      className: 'Kinh tế chính trị Mác - Lênin (11)',
+      credits: 2
+    });
+
+    state = Storage.syncRegisteredCourses(
+      state,
+      [{
+        courseId: '',
+        code: '',
+        name: 'Kinh tế chính trị Mác - Lênin (11)',
+        credits: 0,
+        lecturer: 'ThS. Lương Xuân Thành',
+        sessions: [{ scheduleRaw: 'T.Năm 6->7', weeksRaw: '22->25,29->39', room: 'V.A209' }],
+        fromLichHoc: true
+      }],
+      null,
+      2000
+    );
+
+    assert.equal(state.registeredCourses[0].courseId, '105');
+    assert.equal(state.registeredCourses[0].code, 'BA1002');
+    assert.equal(state.registeredCourses[0].credits, 2);
+    assert.equal(state.catalog['105'].isRegistered, true);
+    assert.equal(Object.keys(state.plannedClasses).length, 0);
   });
 });
