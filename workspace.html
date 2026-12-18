@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết học phần VKU — Đăng ký &amp; Lịch học dự kiến</title>
+  <link rel="stylesheet" href="workspace.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="header-title-wrap">
+          <h1>Chi tiết học phần VKU</h1>
+          <div class="header-badges">
+            <span id="originBadge" class="badge badge-gray">Chưa quét cổng</span>
+            <span id="liveStatusBadge" class="badge badge-orange">Offline Cache</span>
+            <span id="creditSummaryBadge" class="badge badge-green tabular-nums">0 + 0 / ? TC</span>
+            <span id="lastScanText" class="meta-text"></span>
+          </div>
+        </div>
+
+        <div class="header-top-actions">
+          <label class="timeout-wrap" title="Thời gian chờ tối đa mỗi request khi server quá tải">
+            <span>Timeout</span>
+            <select id="timeoutSelect" aria-label="Timeout mỗi request">
+              <option value="10000">10s</option>
+              <option value="15000" selected>15s</option>
+              <option value="20000">20s</option>
+              <option value="30000">30s</option>
+            </select>
+          </label>
+          <button id="scanPortalBtn" type="button" class="btn-outline">Quét lại trang VKU</button>
+          <button id="exportJsonBtn" type="button" class="btn-outline">Xuất JSON</button>
+          <button id="importJsonBtn" type="button" class="btn-outline">Nhập JSON</button>
+          <input id="importFileInput" type="file" accept=".json,application/json" class="hidden">
+        </div>
+      </div>
+
+      <!-- Progress Bar (AIMD resilient fetch status) -->
+      <div id="progressWrap" class="progress-wrap hidden" aria-live="polite">
+        <div class="progress-bar-bg">
+          <div id="progressBarFill" class="progress-bar-fill"></div>
+        </div>
+        <span id="progressText" class="progress-text tabular-nums">0/0</span>
+        <span id="aimdBadge" class="badge badge-green">AIMD: 2 luồng</span>
+        <button id="stopFetchBtn" type="button" class="btn-danger btn-sm hidden">Dừng tải</button>
+        <button id="retryFailedBtn" type="button" class="btn-orange btn-sm hidden">Thử lại lỗi (<span id="failedCountBadge">0</span>)</button>
+        <button id="dismissProgressBtn" type="button" class="btn-outline btn-sm">Ẩn</button>
+      </div>
+
+      <!-- Familiar v1 Course Picker + Toolbar Controls -->
+      <div class="toolbar">
+        <div class="course-picker" id="coursePickerRoot">
+          <input id="pickerSearch" class="picker-search" type="search" placeholder="Tìm học phần (gõ không dấu, tên viết tắt như xstk, mã HP, hoặc ID)..." autocomplete="off">
+          <div id="pickerDropdown" class="picker-dropdown" role="listbox"></div>
+          <div id="pickerTags" class="picker-tags"></div>
+        </div>
+
+        <div class="toolbar-controls">
+          <label class="ctrl-check">
+            <input id="onlyOpenToggle" type="checkbox">
+            <span>Chỉ còn chỗ</span>
+          </label>
+          <label class="ctrl-check">
+            <input id="hideConflictToggle" type="checkbox">
+            <span>Ẩn trùng lịch</span>
+          </label>
+          <label class="ctrl-check" title="Bắt buộc tải lại kể cả học phần đã có cache">
+            <input id="forceRefreshToggle" type="checkbox">
+            <span>Tải mới</span>
+          </label>
+          <button id="fetchSelectedBtn" type="button" class="btn-blue">Tải lớp đã chọn (<span id="selectedCountBadge">0</span>)</button>
+          <button id="fetchAllBtn" type="button" class="btn-green">Tải toàn bộ</button>
+          <button id="toggleAllAccordionsBtn" type="button" class="btn-outline">Mở / Đóng tất cả</button>
+          <button id="clearPickerBtn" type="button" class="btn-outline">Bỏ chọn</button>
+        </div>
+      </div>
+
+      <!-- Sub-navigation Tabs -->
+      <nav class="view-tabs" aria-label="Chế độ xem">
+        <button type="button" class="view-tab active" data-tab="classes">
+          Danh sách lớp (<span id="tabClassesCount" class="tabular-nums">0</span>)
+        </button>
+        <button type="button" class="view-tab" data-tab="timetable">
+          Lịch học dự kiến (<span id="tabPlannedCount" class="tabular-nums">0</span>)
+        </button>
+        <button type="button" class="view-tab" data-tab="vault">
+          Đã ĐK &amp; Hủy nhanh / Kho ID (<span id="tabRegCount" class="tabular-nums">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- View 1: Classes (v1 TOC + Accordions + Card Grid) -->
+  <section id="tabPanelClasses" class="tab-panel active">
+    <div class="layout">
+      <aside class="toc" id="tocContainer" aria-label="Mục lục học phần">
+        <div class="toc-title">Mục lục học phần</div>
+        <div id="tocList"></div>
+      </aside>
+      <main id="courseList" class="course-list"></main>
+    </div>
+  </section>
+
+  <!-- View 2: Planned Timetable -->
+  <section id="tabPanelTimetable" class="tab-panel">
+    <div class="card-container">
+      <div class="section-toolbar">
+        <div class="tt-legend">
+          <span><i class="swatch swatch-reg"></i> Đã đăng ký (Cổng)</span>
+          <span><i class="swatch swatch-plan"></i> Dự kiến (Đã ghim)</span>
+          <span><i class="swatch swatch-conflict"></i> Trùng lịch</span>
+        </div>
+        <div class="section-actions">
+          <button id="copyAllPlannedBtn" type="button" class="btn-outline">Copy tất cả link ĐK dự kiến</button>
+          <button id="openAllPlannedBtn" type="button" class="btn-green">Mở tất cả link ĐK dự kiến</button>
+          <button id="clearPlannedBtn" type="button" class="btn-danger">Xóa hết dự kiến</button>
+        </div>
+      </div>
+
+      <div id="conflictAlertsBox" class="error-section hidden"></div>
+      <div id="timetableGridWrap" class="timetable-wrap"></div>
+    </div>
+  </section>
+
+  <!-- View 3: Registered Courses, History & Course ID Vault -->
+  <section id="tabPanelVault" class="tab-panel">
+    <div class="card-container">
+      <div class="vault-section">
+        <h3>Hủy nhanh bằng ID học phần</h3>
+        <p class="meta-text" style="margin-top:0;">Tạo trực tiếp URL <code>/sv/xoa-dang-ky-tung-lophp?id=...</code> theo đúng cổng đã quét.</p>
+        <div class="manual-cancel-row">
+          <input id="manualOriginInput" type="url" class="picker-search input-origin" placeholder="https://daotao.vku.udn.vn" aria-label="Cổng VKU">
+          <input id="manualCourseIdInput" type="text" class="picker-search input-id" placeholder="Nhập ID HP (vd: 65, 81)" aria-label="ID học phần">
+          <button id="manualCopyCancelBtn" type="button" class="btn-outline">Copy link Hủy</button>
+          <button id="manualOpenCancelBtn" type="button" class="btn-danger">Mở link Hủy</button>
+        </div>
+        <div id="manualCancelPreview" class="cancel-preview"></div>
+      </div>
+
+      <div class="vault-section">
+        <div class="section-toolbar">
+          <h3 style="margin:0;">Các lớp đã đăng ký (từ cổng VKU)</h3>
+          <span id="registeredSummaryBadge" class="badge badge-green tabular-nums">0 môn</span>
+        </div>
+        <div id="registeredTableWrap" class="table-wrap"></div>
+      </div>
+
+      <div class="vault-section">
+        <div class="section-toolbar">
+          <h3 style="margin:0;">Lịch sử bấm Đăng ký (Để ĐK lại nhanh sau khi Hủy)</h3>
+          <button id="clearHistoryBtn" type="button" class="btn-outline btn-sm">Xóa lịch sử</button>
+        </div>
+        <div id="historyTableWrap" class="table-wrap"></div>
+      </div>
+
+      <div class="vault-section">
+        <div class="section-toolbar">
+          <h3 style="margin:0;">Kho ID toàn bộ học phần đã lưu</h3>
+          <input id="vaultSearchInput" type="search" class="picker-search" style="max-width:300px;" placeholder="Tìm không dấu, mã HP, ID...">
+        </div>
+        <div id="idVaultTableWrap" class="table-wrap"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Confirm Cancel Dialog -->
+  <dialog id="confirmCancelDialog" class="vku-dialog">
+    <form method="dialog" class="dialog-box">
+      <h3>Xác nhận mở link Hủy học phần</h3>
+      <p id="confirmCancelText"></p>
+      <div class="dialog-url-box" id="confirmCancelUrl"></div>
+      <p class="dialog-warning">Thao tác này mở trực tiếp link hủy trên cổng VKU (nếu phiên đăng nhập còn hiệu lực, học phần có thể bị xóa ngay).</p>
+      <div class="dialog-actions">
+        <button id="confirmCancelAbortBtn" type="button" class="btn-outline">Hủy bỏ</button>
+        <button id="confirmCancelProceedBtn" type="button" class="btn-danger">Vẫn mở link Hủy</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Import Mode Dialog -->
+  <dialog id="importModeDialog" class="vku-dialog">
+    <form method="dialog" class="dialog-box">
+      <h3>Chọn cách nhập file Backup JSON</h3>
+      <p id="importSummaryText"></p>
+      <div class="dialog-actions">
+        <button id="importCancelBtn" type="button" class="btn-outline">Đóng</button>
+        <button id="importMergeBtn" type="button" class="btn-green">Gộp thêm (Merge)</button>
+        <button id="importReplaceBtn" type="button" class="btn-danger">Ghi đè toàn bộ (Replace)</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="lib/schedule-parser.js"></script>
+  <script src="lib/vku-parser.js"></script>
+  <script src="lib/storage.js"></script>
+  <script src="workspace.js"></script>
+</body>
+</html>

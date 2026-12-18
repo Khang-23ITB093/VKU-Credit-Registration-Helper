@@ -1,17 +1,18 @@
 {
   "manifest_version": 3,
   "name": "VKU Credit Registration Helper",
-  "version": "1.0",
-  "description": "Helper extension for VKU credit registration system",
+  "version": "2.0.0",
+  "description": "Hỗ trợ đăng ký tín chỉ VKU chống quá tải, lưu cache offline, kho ID hủy nhanh và lịch học dự kiến",
   "permissions": [
     "storage",
     "activeTab",
-    "scripting"
+    "scripting",
+    "tabs"
   ],
   "host_permissions": [
     "https://daotao.vku.udn.vn/*",
-    "https://dk2.vku.udn.vn/sv/*",
-    "https://dk1.vku.udn.vn/sv/*"
+    "https://dk1.vku.udn.vn/*",
+    "https://dk2.vku.udn.vn/*"
   ],
   "action": {
     "default_popup": "popup.html",
@@ -28,7 +29,11 @@
         "https://dk1.vku.udn.vn/*",
         "https://dk2.vku.udn.vn/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "lib/vku-parser.js",
+        "lib/storage.js",
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ],
@@ -38,4 +43,4 @@
   "content_security_policy": {
     "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
   }
-} 
+}
